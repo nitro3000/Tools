@@ -14,8 +14,10 @@ An ultra-lightweight slide-on holder for **Makita 18V LXT** cordless tools with 
 
 ### Files
 
-- [`makita_18v_tool_holder_3screw.stl`](makita_18v_tool_holder_3screw.stl) — 3 countersunk screw holes in a triangle pattern + debossed **"Makita 18V"** signature (ready to print upright, 0% supports)
-- [`makita_18v_tool_holder_2screw.stl`](makita_18v_tool_holder_2screw.stl) — 2 inline countersunk screw holes + debossed **"Makita 18V"** signature (ready to print upright, 0% supports)
+- [`makita_18v_tool_holder_3screw.3mf`](makita_18v_tool_holder_3screw.3mf) — **3MF** (millimeters, ready to print upright, 0% supports) — 3 countersunk screw holes in a triangle pattern + debossed **"Makita 18V"** signature
+- [`makita_18v_tool_holder_3screw.stl`](makita_18v_tool_holder_3screw.stl) — **STL** (same 3-hole triangle model)
+- [`makita_18v_tool_holder_2screw.3mf`](makita_18v_tool_holder_2screw.3mf) — **3MF** (millimeters, ready to print upright, 0% supports) — 2 inline countersunk screw holes + debossed **"Makita 18V"** signature
+- [`makita_18v_tool_holder_2screw.stl`](makita_18v_tool_holder_2screw.stl) — **STL** (same 2-hole inline model)
 - [`makita_18v_tool_holder.scad`](makita_18v_tool_holder.scad) — Parametric OpenSCAD source for tuning rail clearance, screw size, hole layout (`"triangle"`, `"inline"`, `"2screw"`), or text
 
 ### Specs
