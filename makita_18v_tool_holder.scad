@@ -34,12 +34,14 @@ base_w       = 62.0;
 base_thick   = 5.0;   // Thick enough to fully hide #8 / 4 mm flat-head screw
 corner_r     = 2.0;   // Soft outer bottom corner chamfer/bevel
 
-// Makita 18V LXT slide rails (left & right only; center is completely open!)
-rail_outer_w = 61.4;  // Tip-to-tip width across outward lips (fits ~62.2 mm channel)
-rail_stem_w  = 55.6;  // Outer width of stem neck (fits inside ~58.1 mm tool opening)
-rail_wall_t  = 5.0;   // Solid stem wall thickness (gives generous strength)
+// Makita 18V LXT slide rails — exact fit matched to NEW 3.0 Makita Tool Holder Bracket.STL:
+//   outer lip-to-lip = 60.70 mm, stem neck = 53.80 mm, lip overhang = 3.45 mm/side,
+//   vertical slot gap = 4.00 mm (reference measured 3.96 mm)
+rail_outer_w = 60.7;  // Tip-to-tip width across outward lips
+rail_stem_w  = 53.8;  // Outer width of stem neck under lips
+rail_wall_t  = 3.8;   // Stem wall thickness (reference uses ~3.4 mm; 3.8 mm adds strength)
 neck_h       = 4.0;   // Vertical slot gap under the lip for the tool's inward rail
-lip_h        = 3.4;   // Vertical thickness of the retention lip
+lip_h        = 4.0;   // Vertical thickness of the retention lip
 lip_chamfer  = 0.7;   // Small chamfer on top outer lip corner for smooth sliding
 
 // Minimal entry lead-in taper at the open front end (helps one-handed loading)
