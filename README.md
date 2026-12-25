@@ -22,15 +22,17 @@ An ultra-lightweight slide-on holder for **Makita 18V LXT** cordless tools with 
 
 ### Specs
 
-- **Dimensions:** `62.0 × 52.0 × 13.0 mm` (width × slide length × height)
-- **Volume:** `21.60 cm³` (~26.8 g PLA / ~27.4 g PETG at 100% solid) — **66% lighter** than the reference `NEW 3.0 Makita Tool Holder Bracket.STL` (`63.59 cm³` / ~78.8 g)
-- **Exact Makita 18V rail fit** (measured from `NEW 3.0 Makita Tool Holder Bracket.STL`):
-  - Outer lip-to-lip width: `60.70 mm`
-  - Stem neck outer width: `53.80 mm` (`3.45 mm` lip overhang per side)
-  - Vertical slot gap: `4.00 mm` (reference: `3.96 mm`)
-  - Lip thickness: `4.00 mm`
-- **Screw holes:** Sized for `#8` / `4.0 mm` flat-head wood or drywall screws (`Ø4.4 mm` shaft, `Ø9.0 mm` 90° cone groove, `0.5 mm` extra recess) with **45° teardrop roofs** so screw heads sit completely hidden below the deck
-- **Signature:** Debossed `"Makita 18V"` (`0.7 mm` deep, centered on the open wall-facing deck)
+- **Dimensions:** `64.0 × 50.0 × 15.8 mm` (width × slide length × height)
+- **Volume:** `24.66 cm³` (~30.6 g PLA / ~31.3 g PETG at 100% solid) — **83% lighter (~6× less filament)** than `Makita Tool Holder.stl` (`146.83 cm³` / ~182.1 g)
+- **Exact Makita 18V LXT tool-holder rail fit** (measured directly from `Makita Tool Holder.stl`):
+  - Outer lip-to-lip width: `59.60 mm` (`±29.80 mm`)
+  - Stem neck outer width: `53.60 mm` (`±26.80 mm` → `3.00 mm` lip overhang per side)
+  - Vertical slot gap under lip: `7.40 mm`
+  - Retention lip thickness: `3.40 mm`
+  - Working rail length: `50.0 mm` (reference working rail: `~45.7 mm`)
+- **Flat print base:** Rear end-stop rises `8.0 mm` above the deck for a wide, stable **`64 × 13 mm`** flat first-layer footprint on the build plate
+- **Screw holes:** 3 inline-accessible countersunk holes in a triangle pattern, sized for `#8` / `4.0 mm` flat-head wood or drywall screws (`Ø4.4 mm` shaft, `Ø9.0 mm` 90° cone groove, `0.5 mm` extra recess) with **45° teardrop roofs** so screw heads sit completely hidden below the deck
+- **Signature:** Debossed `"Makita 18V"` (`0.7 mm` deep, `4.5 mm` bold, centered cleanly between the triangle holes)
 
 ### Recommended Print Settings
 
