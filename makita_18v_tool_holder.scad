@@ -1,68 +1,63 @@
 // =============================================================================
-// Ultra-Minimalist Makita 18V LXT Tool Holder / Wall & Ceiling Bracket
+// Ultra-Minimalist Makita 18V LXT Tool Holder (BL1850B Reverse-Engineered)
 // =============================================================================
-// Exact rail geometry measured directly from the user-supplied working model:
-//   `Makita Tool Holder.stl` (146.83 cm^3 / ~182 g PLA)
+// Rail profile reverse-engineered directly from the female BL1850B cavity of:
+//   `Makita Battery Holder Minimal V3.0.STL`
 //
-// Exact reference rail cross-section (relative to flat rail floor Z=46.30):
-//   - Outer lip-to-lip width : 59.60 mm  (X = +/- 29.80 mm)
-//   - Stem neck outer width  : 53.60 mm  (X = +/- 26.80 mm -> 3.00 mm lip/side)
-//   - Slot height under lip  :  7.40 mm  (Z = 46.30 .. 53.70 mm)
-//   - Retention lip thick    :  3.40 mm  (Z = 53.70 .. 57.10 mm)
-//   - Working rail length    : ~45.7 mm  (ours uses 50.0 mm for sturdy hold)
+// Measured battery-holder female cavity (relative to floor Y_rel = 9.00 mm):
+//   - Outer groove width : 61.70 mm (+/- 30.85)  -> tool/battery lip ~60.6 mm
+//   - Inner lip opening  : 54.80 mm (+/- 27.40)  -> tool/battery neck ~53.8 mm
+//   - Holder lip thick   :  5.55 mm (18.40..23.95) -> slot gap (neck_h) = 6.0 mm
+//   - Groove height      :  9.40 mm ( 9.00..18.40) -> lip_h = 5.5 mm (strong)
 //
-// This minimalist redesign cuts out 84% of the plastic (~23.6 cm^3 vs 146.8 cm^3)
-// with ZERO supports, wide flat rear-stop bed contact, 3 triangle countersunk
-// screw holes (hidden heads), and a debossed "Makita 18V" wall signature.
+// Prints UPRIGHT on the wide flat rear end-stop face (62 x 16.5 mm bed contact)
+// with ZERO supports and 45-degree teardrop tops on all 3 screw holes.
 // =============================================================================
 
 /* [Print & Export Settings] */
 // true  = ready-to-print orientation (rear stop flat on Z=0, NO supports)
-// false = mounted preview orientation (flat base on Z=0)
+// false = mounted preview orientation (flat wall/ceiling back on Z=0)
 print_orientation = true;
 
 // Smoothness for circular holes & chamfers
 $fn = 48;
 
 /* [Main Dimensions (mm)] */
-// Overall bracket length along the slide direction (ref working rail = 45.7 mm)
+// Overall bracket length along slide direction (compact & sturdy)
 length       = 50.0;
 
-// Flat mounting base plate (64 mm wide gives clean lip clearance & flat print base)
-base_w       = 64.0;
-base_thick   = 5.0;   // Thick enough to fully hide #8 / 4 mm flat-head screw
-corner_r     = 2.0;   // Soft outer bottom corner chamfer
+// Flat mounting base plate (wide enough for crisp rail seating)
+base_w       = 62.0;
+base_thick   = 5.0;   // Hides #8 / 4.0 mm flat-head screw completely below deck
+corner_r     = 1.5;   // Subtle chamfer on outer bottom wall-contact corners
 
-// Exact Makita 18V LXT tool-holder rail dimensions from `Makita Tool Holder.stl`
-rail_outer_w = 59.6;  // Tip-to-tip width across outward lips (2 * 29.80)
-rail_stem_w  = 53.6;  // Outer width of stem neck under lips (2 * 26.80)
-rail_wall_t  = 5.0;   // Solid stem wall thickness (strong + open 43.6 mm center)
-neck_h       = 7.4;   // Vertical slot gap under lip (53.70 - 46.30 = 7.40 mm)
-lip_h        = 3.4;   // Vertical thickness of retention lip (57.10 - 53.70 = 3.40 mm)
-lip_chamfer  = 0.7;   // Small chamfer on top outer lip corner for smooth sliding
+// Reverse-engineered BL1850B male rail dimensions (matches Minimal V3.0 cavity
+// with ~0.5 mm smooth sliding clearance per side!)
+rail_outer_w = 60.6;  // Tip-to-tip width across outward lips (inside 61.70 mm)
+rail_stem_w  = 53.8;  // Outer width of stem neck under lips (inside 54.80 mm)
+rail_wall_t  = 4.6;   // Solid stem wall thickness (open center = 44.6 mm!)
+neck_h       = 6.0;   // Vertical slot gap under lip (clears 5.55 mm tool rail)
+lip_h        = 5.5;   // Vertical thickness of retention lip (fits 9.40 mm groove)
+lip_chamfer  = 0.8;   // Clean chamfer on top outer lip corner for smooth entry
 
-// Minimal entry lead-in taper at the open front end (helps one-handed loading)
-lead_in_len  = 3.0;
-lead_in_in   = 0.8;   // Narrow each side by 0.8 mm at the very tip
-
-// Rear end-stop plate — rises 8 mm above deck so the part has a wide, rock-solid
-// flat bottom footprint (64 x 13 mm) on the build plate when printed upright!
+// Rear end-stop plate — full rail height for a massive 62 x 16.5 mm flat
+// footprint on the build plate (zero wobble on bed-slinger printers!)
 stop_thick   = 3.5;
-stop_extra_h = 8.0;
+stop_extra_h = neck_h + lip_h;
 
 /* [Screw Holes (3 countersunk cone grooves in triangle pattern)] */
 // Pattern: "triangle" (default 3-hole), "inline" (3-hole), or "2screw"
 screw_pattern    = "triangle";
-screw_end_offset = 11.0; // Distance from front/rear edges for inline/2screw
+screw_end_offset = 11.0;
 // Triangle layout (2 upper holes near entry for anti-torque + 1 lower center)
-tri_top_x        = 12.0; // Half-width between the 2 upper holes (24 mm span)
-tri_top_y        = 38.0; // Y position of the 2 upper holes
-tri_bot_y        = 12.5; // Y position of the lower center hole
+tri_top_x        = 12.0; // 24 mm horizontal span
+tri_top_y        = 38.0;
+tri_bot_y        = 12.5;
 
 // Sized for standard #8 / 4.0 mm flat-head wood or drywall screws
-screw_shaft_d    = 4.4;  // Clearance hole for screw shank
-screw_head_d     = 9.0;  // Top cone diameter (hides screw head cleanly)
-screw_recess     = 0.5;  // Extra straight pocket above cone so head sits below deck
+screw_shaft_d    = 4.4;  // Shank clearance
+screw_head_d     = 9.0;  // Countersink cone outer diameter
+screw_recess     = 0.5;  // Extra recess so screw head sits below deck
 screw_cone_h     = (screw_head_d - screw_shaft_d) / 2;
 
 /* [Wall-Facing Signature] */
@@ -70,8 +65,8 @@ label_enable     = true;
 label_text       = "Makita 18V";
 label_font       = "Liberation Sans:style=Bold";
 label_size       = 4.5;
-label_depth      = 0.7;  // Debossed into deck (zero supports, never snags tool)
-label_y          = 25.5; // Centered cleanly between triangle holes
+label_depth      = 0.5;  // Shallow 0.5 mm deboss (zero droop / clean vertical wall)
+label_y          = 25.5; // Centered between the triangle screw holes
 
 // -----------------------------------------------------------------------------
 // Derived geometry
@@ -86,22 +81,22 @@ z_lip_top    = base_thick + neck_h + lip_h;
 eps = 0.02;
 
 // 2D cross-section of the bracket in the X-Z plane (extruded along Y = length)
-module holder_profile(inward_shrink = 0) {
+module holder_profile() {
     bx  = base_w / 2;
-    ro  = rail_outer_x - inward_shrink;
-    rs  = rail_stem_x  - inward_shrink * 0.5;
+    ro  = rail_outer_x;
+    rs  = rail_stem_x;
     ri  = rail_inner_x;
     lc  = min(lip_chamfer, lip_h * 0.4);
-    cr  = min(corner_r, base_thick * 0.45);
+    cr  = min(corner_r, base_thick * 0.4);
 
     polygon(points = [
-        // Base plate bottom with chamfered outer edges
+        // Base plate bottom with subtle outer corner chamfers
         [-bx + cr, 0],
         [ bx - cr, 0],
         [ bx,      cr],
         [ bx,      z_deck],
 
-        // Right rail stem & outward retention lip
+        // Right rail stem & outward retention lip (BL1850B male profile)
         [ rs,      z_deck],
         [ rs,      z_lip_bot],
         [ ro,      z_lip_bot],
@@ -110,7 +105,7 @@ module holder_profile(inward_shrink = 0) {
         [ ri,      z_lip_top],
         [ ri,      z_deck],
 
-        // Open center channel across deck (zero wasted material!)
+        // Wide open center channel (zero wasted material!)
         [-ri,      z_deck],
 
         // Left rail stem & outward retention lip (mirror)
@@ -127,8 +122,7 @@ module holder_profile(inward_shrink = 0) {
     ]);
 }
 
-// 2D teardrop circle (45-degree roof pointing toward +Y in local coords,
-// which becomes +Z upward when rotated for upright printing -> ZERO supports!)
+// 2D teardrop circle (45-degree roof pointing toward +Y local -> +Z print up)
 module teardrop_circle(d) {
     r = d / 2;
     union() {
@@ -141,7 +135,7 @@ module teardrop_circle(d) {
     }
 }
 
-// Single countersunk screw hole with teardrop roof along +Y (print +Z)
+// Single countersunk screw hole with 45-degree teardrop roof (ZERO supports!)
 module screw_hole_cs(x_pos, y_pos) {
     translate([x_pos, y_pos, 0]) {
         translate([0, 0, -eps])
@@ -166,7 +160,7 @@ module screw_hole_cs(x_pos, y_pos) {
     }
 }
 
-// Debossed "Makita 18V" signature on the front deck (visible on wall mount)
+// Shallow debossed "Makita 18V" signature on the front wall-facing deck
 module wall_signature() {
     translate([0, label_y, base_thick - label_depth])
         linear_extrude(height = label_depth + eps, convexity = 10)
@@ -179,30 +173,20 @@ module wall_signature() {
             );
 }
 
-// Full bracket in local mounted orientation:
+// Full bracket in mounted orientation:
 //   X = width (centered at 0)
 //   Y = slide direction (0 = rear end stop / bottom, length = open entry / top)
 //   Z = height above wall/ceiling surface (0 = mounting face)
 module makita_holder_mounted() {
     difference() {
         union() {
-            // Main extruded rail body (with tiny chamfered entry lead-in at front)
-            rotate([90, 0, 0]) {
-                translate([0, 0, -(length - lead_in_len)])
-                    linear_extrude(height = length - lead_in_len, convexity = 10)
-                        holder_profile(0);
+            // Pure constant-profile extrusion -> ZERO overhangs anywhere!
+            rotate([90, 0, 0])
+                translate([0, 0, -length])
+                    linear_extrude(height = length, convexity = 10)
+                        holder_profile();
 
-                hull() {
-                    translate([0, 0, -(length - lead_in_len)])
-                        linear_extrude(height = 0.01, convexity = 10)
-                            holder_profile(0);
-                    translate([0, 0, -length])
-                        linear_extrude(height = 0.01, convexity = 10)
-                            holder_profile(lead_in_in);
-                }
-            }
-
-            // Wide flat rear end-stop bar (gives 64 x 13 mm flat bed contact!)
+            // Full-height flat rear end-stop bar (62 x 16.5 mm bed footprint!)
             translate([-base_w / 2 + corner_r, 0, base_thick - eps])
                 cube([base_w - 2 * corner_r, stop_thick, stop_extra_h + eps]);
         }
@@ -227,8 +211,8 @@ module makita_holder_mounted() {
 
 // Output in either ready-to-print upright orientation or mounted orientation
 if (print_orientation) {
-    // Rear end-stop face (Y = 0) lies flat on Z = 0, slide axis goes up +Z.
-    // Wide 64 x 13 mm flat contact patch, ZERO supports!
+    // Rear end-stop face (Y = 0) lies flat on build plate Z = 0.
+    // Slide axis runs straight up along +Z (0 .. 50 mm). ZERO overhangs!
     rotate([90, 0, 0])
         makita_holder_mounted();
 } else {

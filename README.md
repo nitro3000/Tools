@@ -22,17 +22,17 @@ An ultra-lightweight slide-on holder for **Makita 18V LXT** cordless tools with 
 
 ### Specs
 
-- **Dimensions:** `64.0 × 50.0 × 15.8 mm` (width × slide length × height)
-- **Volume:** `24.66 cm³` (~30.6 g PLA / ~31.3 g PETG at 100% solid) — **83% lighter (~6× less filament)** than `Makita Tool Holder.stl` (`146.83 cm³` / ~182.1 g)
-- **Exact Makita 18V LXT tool-holder rail fit** (measured directly from `Makita Tool Holder.stl`):
-  - Outer lip-to-lip width: `59.60 mm` (`±29.80 mm`)
-  - Stem neck outer width: `53.60 mm` (`±26.80 mm` → `3.00 mm` lip overhang per side)
-  - Vertical slot gap under lip: `7.40 mm`
-  - Retention lip thickness: `3.40 mm`
-  - Working rail length: `50.0 mm` (reference working rail: `~45.7 mm`)
-- **Flat print base:** Rear end-stop rises `8.0 mm` above the deck for a wide, stable **`64 × 13 mm`** flat first-layer footprint on the build plate
-- **Screw holes:** 3 inline-accessible countersunk holes in a triangle pattern, sized for `#8` / `4.0 mm` flat-head wood or drywall screws (`Ø4.4 mm` shaft, `Ø9.0 mm` 90° cone groove, `0.5 mm` extra recess) with **45° teardrop roofs** so screw heads sit completely hidden below the deck
-- **Signature:** Debossed `"Makita 18V"` (`0.7 mm` deep, `4.5 mm` bold, centered cleanly between the triangle holes)
+- **Dimensions:** `62.0 × 50.0 × 16.5 mm` (width × slide length × height)
+- **Volume:** `23.91 cm³` (~29.6 g PLA / ~30.4 g PETG at 100% solid) — **84% lighter (~6× less filament)** than `Makita Tool Holder.stl` (`146.83 cm³` / ~182.1 g)
+- **BL1850B reverse-engineered rail fit** (inverted from the female cavity of `Makita Battery Holder Minimal V3.0.STL`):
+  - Outer lip-to-lip width: `60.60 mm` (inside `61.70 mm` cavity, `~0.55 mm/side` clearance)
+  - Stem neck outer width: `53.80 mm` (inside `54.80 mm` opening, `~0.50 mm/side` clearance)
+  - Vertical slot gap under lip: `6.00 mm` (clears `5.55 mm` tool rail lip)
+  - Retention lip thickness: `5.50 mm` (fits inside `9.40 mm` groove height)
+- **Zero structural overhangs:** Constant-profile upright extrusion (`0.00 mm²` structural overhang above `Z = 0`; only shallow `0.5 mm` recessed text strokes)
+- **Flat print base:** Full-height rear end-stop gives a wide, stable **`62.0 × 16.5 mm`** flat first-layer footprint on the build plate
+- **Screw holes:** 3 countersunk holes in a triangle pattern, sized for `#8` / `4.0 mm` flat-head wood or drywall screws (`Ø4.4 mm` shaft, `Ø9.0 mm` 90° cone groove, `0.5 mm` extra recess) with **45° teardrop roofs** so screw heads sit completely hidden below the deck
+- **Signature:** Debossed `"Makita 18V"` (`0.5 mm` deep, `4.5 mm` bold, centered cleanly between the triangle holes)
 
 ### Recommended Print Settings
 
